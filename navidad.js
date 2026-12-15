@@ -53,7 +53,7 @@
     senal.style.transform = "translate3d(0," + ((1 - re) * 112).toFixed(1) + "%,0) rotate(" + (Math.sin(t * 0.0012) * 0.8 + Math.sin(t * 0.011) * cerca * 1.6 + Math.sin(t * 0.02) * golpe * 9).toFixed(2) + "deg)";
     var cp = seg(now, 0.2, 0.4), ce = cp === 1 ? 1 : 1 - Math.pow(2, -8 * cp) * Math.cos(cp * 9);
     poste.style.transform = "translate3d(-50%," + (-(1 - ce) * 118).toFixed(1) + "%,0) rotate(" + (Math.sin(t * 0.0008) * 0.35).toFixed(2) + "deg)";
-    cartel.style.transform = "translate3d(0," + (-(1 - ce) * 330).toFixed(1) + "px,0) rotate(" + (Math.sin(t * 0.0009) * 1.5 + 1.2).toFixed(2) + "deg)";
+    cartel.style.transform = "translate3d(0," + (-(1 - ce) * (movil ? 520 : 330)).toFixed(1) + "px,0) rotate(" + (Math.sin(t * 0.0009) * 1.5 + 1.2).toFixed(2) + "deg)";
     garco.style.opacity = seg(ent, 0.6, 0.95).toFixed(3);
     var hg = globo.offsetHeight, s = seg(now, 0.24, 0.94);
     var y = (H + 30) + (-hg - H - 60) * s, x = Math.sin(t * 0.0007) * 14 + Math.sin(s * 5.2) * W * (movil ? 0.07 : 0.035);

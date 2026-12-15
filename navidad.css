@@ -159,3 +159,19 @@
 .cartel__f{display:none}
 @media(max-width:820px){.poste{display:none}.cartel__f{display:block;position:absolute;z-index:1;left:50%;bottom:calc(100% + 21vw);width:112%;height:auto;translate:-50% 0;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45))}}
 @media(min-width:821px) and (max-width:1120px){.poste{left:-38px}}
+
+/* ---------- Móvil (16/12, captura de Yeray): --s = altura de la nieve; todo se apoya en ella ----------
+   --d = lo que crece la pantalla cuando Safari esconde su barra: la escena llega siempre hasta abajo. */
+@media(max-width:820px){
+  .navi{--d:calc(100lvh - 100svh);--s:calc(114px + var(--d) + env(safe-area-inset-bottom));--h:min(24svh,190px)}
+  .navi.is-live .navi__esc{height:calc(100svh + var(--d))}
+  .navi__esc{padding-top:calc(var(--nav-h) + 16px);padding-bottom:calc(var(--s) - 34px);gap:22px}
+  .navi h2 span:first-child{font-size:25.5vw;line-height:1}
+  .navi__p{max-width:55vw;font-size:clamp(17px,5vw,24px)}
+  .nieve{bottom:0;height:calc(var(--s)*1.12);-webkit-mask-image:none;mask-image:none}
+  .navi.is-live .senal{height:var(--h);bottom:calc(var(--s) - 14px - var(--h)*.16)}
+  .cartel{right:18px;top:calc(var(--nav-h) + 16px + 25.5vw*1.08 + 6px + 13vw)}
+  .cartel span img{height:min(35vw,21svh)}
+  .cartel::before,.cartel::after{display:none}
+  .cartel__f{z-index:2;bottom:calc(100% - 5vw);width:108%}
+}

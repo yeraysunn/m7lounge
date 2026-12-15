@@ -323,3 +323,29 @@ main > .room + section .sec-head .eyebrow,main > .room + .rail .eyebrow{display:
 .mnav__links b{font-weight:600}.mnav__links svg{width:30px;height:30px;color:var(--gold)}
 .mnav__links a.is-active,.mnav__links a:last-child{color:var(--gold)}
 .mnav__foot{margin-top:20px;padding-top:0;border:0;font-size:16px}
+
+/* ---------- Avisos de la cabecera: sorteo + alta en M7 Club ---------- */
+.avisos{position:absolute;z-index:5;left:var(--pad);bottom:clamp(20px,4.5svh,44px);display:grid;gap:10px}
+.avisos .aviso{position:static;display:flex;align-items:center;gap:14px;padding:10px 12px 10px 10px;border-radius:12px;background:rgba(12,8,6,.82);border:1px solid rgba(244,234,219,.24);color:var(--bone);text-align:left;text-decoration:none;transition:border-color .3s}
+.avisos b{display:block;font-family:var(--display);font-weight:600;text-transform:uppercase;font-size:19px;line-height:1.15}
+.avisos i{display:block;margin-top:3px;font-style:normal;font-size:15px;line-height:1.2;color:rgba(244,234,219,.78)}
+.avisos em{margin-left:auto;padding:11px 0;width:84px;text-align:center;border-radius:8px;background:var(--gold);color:var(--ink);font-family:var(--display);font-style:normal;font-weight:600;text-transform:uppercase;font-size:16px;line-height:1;transition:background .3s}
+.avisos .aviso--club{background:#000}
+.aviso .aviso__t{flex:none;display:grid;place-items:center;width:58px;height:40px;border-radius:6px;background:linear-gradient(125deg,#1c1c1c 35%,#4a4a4a 50%,#1c1c1c 65%);border:1px solid rgba(255,255,255,.34);rotate:-5deg}
+.js .aviso .aviso__t img{width:44px;animation:none}
+.aviso--club em{background:#fff;color:#000}
+@media(hover:hover){.avisos .aviso:hover{border-color:var(--gold)}.avisos .aviso--club:hover{border-color:#fff}}
+@media(min-width:821px) and (max-width:1380px){.avisos em{display:none}.avisos .aviso{padding-right:18px}}
+@media(min-width:821px) and (max-width:1120px){.avisos{bottom:auto;top:calc(var(--nav-h) + 14px);grid-auto-flow:column}}
+@media(max-width:820px){
+  .avisos{right:var(--pad);bottom:max(10px,calc((100svh - 630px)*.3));grid-template-columns:1fr 1fr;gap:8px}
+  .avisos .aviso{gap:9px;padding:8px}.avisos em{display:none}
+  .avisos .aviso>img{width:40px}.aviso .aviso__t{width:42px;height:30px}.js .aviso .aviso__t img{width:33px}
+  .avisos b{font-size:16px}.avisos i{font-size:13.5px}
+}
+@media(max-width:820px) and (max-height:640px){.avisos{display:none}}
+.avisos .aviso--club em{background:#fff;color:#000}
+@media(hover:hover){.avisos .aviso--club:hover em{background:var(--gold)}}
+@media(min-width:821px){.avisos{gap:8px}.avisos .aviso{padding-block:6px}.avisos .aviso>img{width:52px}.avisos em{padding-block:10px}}
+@media(max-width:820px){.avisos .aviso{gap:7px;padding:6px 7px}.avisos .aviso>img{width:34px}.aviso .aviso__t{width:36px;height:26px}.js .aviso .aviso__t img{width:29px}.avisos i{font-size:13px;letter-spacing:-.01em}}
+@media(max-width:820px) and (max-height:700px){.avisos{bottom:6px}}
