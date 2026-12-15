@@ -66,6 +66,7 @@
     <a href="#cocteles">Cócteles</a>
     <a href="#shishas">Shishas</a>
     <a href="#carta">Carta</a>
+    <a href="#puntos">Puntos</a>
     <a href="#galeria">Galería</a>
   </nav>
   <div class="nav__cta">
@@ -81,8 +82,9 @@
     <a href="#cocteles" style="--i:2"><small>03</small>Cócteles</a>
     <a href="#shishas" style="--i:3"><small>04</small>Shishas</a>
     <a href="#carta" style="--i:4"><small>05</small>Carta</a>
-    <a href="#galeria" style="--i:5"><small>06</small>Galería</a>
-    <a href="#reservar" style="--i:6"><small>07</small>Reservar</a>
+    <a href="#puntos" style="--i:5"><small>06</small>Puntos</a>
+    <a href="#galeria" style="--i:6"><small>07</small>Galería</a>
+    <a href="#reservar" style="--i:7"><small>08</small>Reservar</a>
   </nav>
   <div class="mnav__foot">
     <div><a href="https://www.instagram.com/m7_lounge/" target="_blank" rel="noopener">@m7_lounge</a><a href="https://www.instagram.com/m7_tarragona/" target="_blank" rel="noopener">@m7_tarragona</a></div>
@@ -99,6 +101,7 @@
     <video data-hero-video muted loop playsinline preload="none" poster="assets/img/hero-poster.webp" aria-hidden="true" data-src="assets/video/hero.mp4"></video>
   </div>
   <div class="hero__shade"></div>
+  <div class="hero__beam" aria-hidden="true"></div>
   <div class="hero__in">
     <p class="eyebrow" data-hero style="--d:.3s">Shisha &amp; Cocktail Lounge</p>
     <h1 class="hero__title" data-chars aria-label="M7 Lounge, Salou y Tarragona">M7 Lounge<em>Salou &amp; Tarragona</em></h1>
@@ -131,6 +134,7 @@
         <figure data-clip><img src="assets/img/tgn-vinilos.webp" alt="Pared de vinilos iluminados en M7 Tarragona" loading="lazy" data-parallax=".08"></figure>
         <figure data-clip style="--d:.25s"><img src="assets/img/amb-copa-mano.webp" alt="Una mano deja un cóctel rojo sobre la mesa" loading="lazy"></figure>
         <span class="collage__tag">Desde Salou</span>
+        <button class="spin" type="button" data-reserve data-spin aria-label="Reservar mesa"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><path id="spin-p" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs><text><textPath href="#spin-p" textLength="280" lengthAdjust="spacing">Reserva tu mesa ✦ Salou &amp; Tarragona ✦</textPath></text></svg><i><svg class="arr"><use href="#i-arr"/></svg></i></button>
       </div>
       <div>
         <p class="lead" data-reveal>Luz baja, buena música y un equipo que te trata como en casa. Hoy somos dos locales, Salou y Tarragona, con la misma barra, la misma carta de sabores y las mismas ganas de que te quedes hasta el cierre.</p>
@@ -178,6 +182,12 @@
     </div>
   </div>
 </section>
+
+<!-- ================= BANDA CINÉTICA ================= -->
+<div class="kin" data-kin aria-hidden="true">
+  <div class="kin__r" data-kin-row="-1"><span>Salou</span><i>✦</i><span>Tarragona</span><i>✦</i><span>Salou</span><i>✦</i><span>Tarragona</span><i>✦</i><span>Salou</span><i>✦</i><span>Tarragona</span><i>✦</i><span>Salou</span><i>✦</i><span>Tarragona</span><i>✦</i><span>Salou</span><i>✦</i><span>Tarragona</span><i>✦</i></div>
+  <div class="kin__r kin__r--out" data-kin-row="1"><span>Shishas</span><i>✦</i><span>Cócteles</span><i>✦</i><span>Fútbol</span><i>✦</i><span>Shishas</span><i>✦</i><span>Cócteles</span><i>✦</i><span>Fútbol</span><i>✦</i><span>Shishas</span><i>✦</i><span>Cócteles</span><i>✦</i><span>Fútbol</span><i>✦</i><span>Shishas</span><i>✦</i><span>Cócteles</span><i>✦</i><span>Fútbol</span><i>✦</i></div>
+</div>
 
 <!-- ================= LOCALES ================= -->
 <section class="venues" id="locales">
@@ -318,6 +328,28 @@
   </div>
 </section>
 
+<!-- ================= PUNTOS TARRAGONA ================= -->
+<section class="puntos" id="puntos">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Puntos M7 · Tarragona</p>
+    <h2 class="h-sec" data-lines><span class="line-mask"><span>Tus puntos</span></span><span class="line-mask" style="--i:1"><span><em>tienen premio</em></span></span></h2>
+    <p class="lead" data-reveal>En M7 Tarragona tus puntos se cambian por consumiciones gratis de nuestra carta.</p>
+    <div class="puntos__qr" data-reveal>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM18 18h3v3h-3zM14 19h2v2h-2zM19 14h2v2h-2zM6 6h1v1H6zM17 6h1v1h-1zM6 17h1v1H6z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      <p><b>Para canjear un premio, pide tu QR en el local.</b> Díselo al camarero en M7 Tarragona y te lo validamos al momento. Los premios no se canjean desde la web.</p>
+    </div>
+    <ul class="puntos__grid">
+      <li class="prem" data-reveal style="--d:0.00s"><b>Bazoka</b><span>Añade un toque de frescor a tu shisha.</span><em>400 pts</em></li>
+      <li class="prem" data-reveal style="--d:0.06s"><b>Chupito de la casa</b><span>Un chupito de la casa gratis de nuestra carta.</span><em>500 pts</em></li>
+      <li class="prem" data-reveal style="--d:0.12s"><b>Refresco</b><span>Un refresco gratis de nuestra carta.</span><em>1.200 pts</em></li>
+      <li class="prem" data-reveal style="--d:0.18s"><b>Cerveza</b><span>Una caña o un champú de nuestra carta.</span><em>1.200 pts</em></li>
+      <li class="prem" data-reveal style="--d:0.24s"><b>Cubata</b><span>Pregunta al camarero qué cubatas entran. No incluye premium.</span><em>2.000 pts</em></li>
+      <li class="prem" data-reveal style="--d:0.30s"><b>Cóctel</b><span>Un cóctel gratis de nuestra carta.</span><em>2.000 pts</em></li>
+      <li class="prem" data-reveal style="--d:0.36s"><b>Shisha</b><span>Una shisha gratis de nuestra carta.</span><em>3.500 pts</em></li>
+    </ul>
+  </div>
+</section>
+
 <!-- ================= GALERÍA ================= -->
 <section class="gallery" id="galeria">
   <div class="wrap">
@@ -328,9 +360,12 @@
       </div>
       <p class="lead" data-reveal style="--d:.15s">Piedra, ámbar y neón. Toca cualquier foto para verla en grande.</p>
     </div>
+    <div class="gal-fold" data-gal-fold>
     <div class="gal" data-gal>
 {{GALLERY}}
     </div>
+    </div>
+    <div class="gal__all"><button class="btn btn--ghost btn--sm" type="button" data-gal-more hidden>Ver todas las fotos</button></div>
     <div class="gal__more" data-reveal>
       <a class="link" href="https://www.instagram.com/m7_lounge/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@m7_lounge</a>
       <a class="link" href="https://www.instagram.com/m7_tarragona/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@m7_tarragona</a>
@@ -366,10 +401,10 @@
     <h2 class="sr">Reserva tu mesa</h2>
     <p class="lead" style="margin-inline:auto" data-reveal>Elige local y escríbenos. Te contestamos por WhatsApp y te guardamos el mejor sitio.</p>
     <div class="cta__cards">
-      <a class="rcard" href="https://wa.me/34682078809?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20M7%20Salou" target="_blank" rel="noopener" data-glow data-reveal>
+      <a class="rcard rcard--salou" href="https://wa.me/34682078809?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20M7%20Salou" target="_blank" rel="noopener" data-glow data-reveal>
         <small>N.º 01</small><b>Salou</b><span>Carrer Major, 7 · 682 078 809</span><em><svg><use href="#i-wa"/></svg>Reservar por WhatsApp</em>
       </a>
-      <a class="rcard" href="https://wa.me/34656997896?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20M7%20Tarragona" target="_blank" rel="noopener" data-glow data-reveal style="--d:.12s">
+      <a class="rcard rcard--tgn" href="https://wa.me/34656997896?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20M7%20Tarragona" target="_blank" rel="noopener" data-glow data-reveal style="--d:.12s">
         <small>N.º 02</small><b>Tarragona</b><span>Carrer de la Nau, 12 · 656 99 78 96</span><em><svg><use href="#i-wa"/></svg>Reservar por WhatsApp</em>
       </a>
     </div>

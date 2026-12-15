@@ -9,7 +9,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
-V = datetime.date.today().strftime("%Y%m%d")
+V = datetime.datetime.now().strftime("%Y%m%d%H%M")
 
 menu = json.loads(subprocess.check_output(
     ["node", "-e", "global.window={};require('./menu.js');process.stdout.write(JSON.stringify(window.M7_MENU))"]))
@@ -43,6 +43,8 @@ SH_TXT = {
     "Mentoladas": "Menta dulce y fruta. Limpias, frías y fáciles de fumar.",
     "Tabaco Negro": "Más cuerpo y más intensidad, para quien ya sabe lo que busca.",
 }
+# Color suave de cada familia (punto junto al título y borde de los sabores al pasar por encima)
+SH_COL = {"Afrutado": "#d9667a", "Cítrico": "#e6c04a", "Dulces": "#d9a274", "Mentoladas": "#6fcfa5", "Tabaco Negro": "#a08468"}
 ON = ' class="on"'
 sh_imgs = "\n".join(
     f'        <img src="assets/img/{f}.webp" alt="" loading="lazy"{ON if i == 0 else ""}>' for i, f in enumerate(SH_IMG))
@@ -50,7 +52,7 @@ sh = []
 for i, g in enumerate(menu["Shishas"]):
     chips = "".join(f'<li class="chip">{esc(it["n"])}<small>{esc(it.get("d", ""))}</small></li>' for it in g["items"])
     note = f'<p class="grp__note">{esc(g["note"])}</p>' if g.get("note") else ""
-    sh.append(f'''        <article class="flav{" on" if i == 0 else ""}" data-flav>
+    sh.append(f'''        <article class="flav{" on" if i == 0 else ""}" data-flav style="--fam:{SH_COL.get(g["title"], "#e8b84b")}">
           <figure><img src="assets/img/{SH_IMG[i]}.webp" alt="Cachimba de M7 Lounge" loading="lazy"></figure>
           <div class="flav__h"><h3 class="flav__t">{esc(g["title"])}</h3><span class="flav__p">{esc(g.get("price", ""))}</span></div>
           <p class="flav__d">{SH_TXT.get(g["title"], "")}</p>

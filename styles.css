@@ -568,9 +568,204 @@ dialog::backdrop{background:rgba(6,5,4,.8);backdrop-filter:blur(8px);-webkit-bac
 .todo{background:rgba(212,69,47,.2);border:1px dashed var(--ember);color:#ffd9d2;padding:1px 8px;border-radius:4px;font-size:.92em}
 .legal__upd{margin-top:18px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint)}
 
+/* ---------- Pulido dic. 2026: ritmo más compacto ---------- */
+:root{--sec:clamp(64px,7.4vw,116px)}
+.manifesto__grid{margin-top:clamp(36px,4.5vw,64px)}
+.exp{padding-bottom:calc(var(--sec) * .55)}
+.futbol__in{padding-block:clamp(72px,10vw,130px)}
+.faq{padding-block:calc(var(--sec) * .3) var(--sec)}
+html.js [data-reveal]{transition-duration:.75s,.85s}
+html.js [data-clip] img{transition-duration:.95s,1.5s}
+html.js [data-clip].is-in img[data-parallax]{transition-duration:.95s}
+html.js [data-lines] .line-mask>span{transition-duration:.9s}
+.gal-fold.is-clip{position:relative;max-height:min(1180px,150vh);overflow:hidden}
+.gal-fold.is-clip::after{content:"";position:absolute;inset:auto 0 0 0;height:220px;background:linear-gradient(180deg,transparent,var(--ink));pointer-events:none;transition:opacity .6s}
+.gal-fold.is-opening{transition:max-height .9s var(--ease-io)}
+.gal-fold.is-opening::after{opacity:0}
+.gal__all{display:flex;justify-content:center;margin-top:-28px;position:relative;z-index:2}
+.gal__all:has([hidden]){display:none}
+
+/* ---------- Pulido dic. 2026: botones ---------- */
+.btn:active,.tab:active,.totop:active{transform:scale(.96)!important;transition-duration:.12s}
+.tab{position:relative;overflow:hidden;transition:color .3s,background .3s,border-color .3s,transform .4s var(--ease)}
+.rip{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.5),rgba(255,255,255,0));pointer-events:none;transform:scale(0);animation:rip .65s var(--ease) forwards}
+.btn--ghost .rip,.tab .rip{background:radial-gradient(closest-side,rgba(232,184,75,.45),rgba(232,184,75,0))}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+.btn__l{position:relative;display:inline-block;overflow:hidden;line-height:1.6}
+.btn__l>span{display:block;transition:transform .55s var(--ease)}
+.btn__l>span+span{position:absolute;left:0;top:0;transform:translateY(115%)}
+@keyframes btnShine{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@keyframes btnGlow{0%{box-shadow:0 0 0 1px rgba(255,220,150,.3) inset,0 14px 40px -14px rgba(242,165,58,.75),0 0 0 0 rgba(232,184,75,.42)}65%,100%{box-shadow:0 0 0 1px rgba(255,220,150,.3) inset,0 14px 40px -14px rgba(242,165,58,.75),0 0 0 16px rgba(232,184,75,0)}}
+@keyframes icoWig{0%,100%{transform:none}30%{transform:rotate(-14deg) scale(1.12)}65%{transform:rotate(10deg) scale(1.12)}}
+.btn--gold::after{animation:btnShine 5.5s var(--ease) infinite}
+.hero__cta .btn--gold,.cta .btn--gold{animation:btnGlow 2.8s ease-out infinite}
+@media(hover:hover){
+  .btn:not([data-magnetic]):hover{transform:translateY(-2px)}
+  .btn:hover .btn__l>span:first-child{transform:translateY(-115%)}
+  .btn:hover .btn__l>span+span{transform:none}
+  .btn--gold:hover{animation:none}
+  .btn--gold:hover::after{animation:none}
+  .btn--ghost:hover{box-shadow:0 16px 40px -18px rgba(244,234,219,.5)}
+  .btn:hover svg:not(.arr){animation:icoWig .6s var(--ease)}
+  .totop.is-on:hover{transform:translateY(-4px)}
+  .tab:hover{transform:translateY(-1px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .btn--gold::after,.hero__cta .btn--gold,.cta .btn--gold,.btn:hover svg:not(.arr){animation:none}
+  .btn__l>span{transition:none}
+}
+
+/* =====================================================================
+   Capa de movimiento (dic. 2026): diseño dinámico sobre la misma base
+   ===================================================================== */
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes ang{to{--ang:360deg}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes goldSweep{0%{background-position:100% 0}45%,100%{background-position:0 0}}
+@keyframes neonIdle{0%,45%,52%,100%{opacity:1}46%{opacity:.4}47%{opacity:.9}49%{opacity:.55}50%{opacity:1}51%{opacity:.7}}
+@keyframes live{0%{box-shadow:0 0 0 0 rgba(255,74,58,.7)}70%,100%{box-shadow:0 0 0 11px rgba(255,74,58,0)}}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.1) translate3d(-1.6%,-1.2%,0)}}
+@keyframes itIn{from{opacity:0;transform:translate3d(-16px,0,0)}}
+@keyframes beam{from{transform:translate3d(-5%,-2%,0) rotate(-3deg)}to{transform:translate3d(6%,3%,0) rotate(7deg)}}
+
+/* Cabecera: luz que se mueve, chispas y brillo en el titular dorado */
+.hero__beam{position:absolute;inset:-22%;z-index:-1;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(36% 40% at 20% 32%,rgba(242,165,58,.3),transparent 70%),radial-gradient(32% 38% at 82% 60%,rgba(212,69,47,.2),transparent 70%),radial-gradient(26% 30% at 55% 88%,rgba(246,213,138,.14),transparent 70%);animation:beam 14s ease-in-out infinite alternate}
+.hero__fx{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hero__in{will-change:transform,opacity}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .hero__title em .ch{background:linear-gradient(100deg,var(--gold) 0%,var(--gold) 38%,#fff6d6 50%,var(--gold) 62%,var(--gold) 100%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;animation:goldSweep 5.5s linear infinite;animation-delay:calc(var(--i) * .07s + 2.2s)}
+  .h-sec em{background:linear-gradient(100deg,var(--gold) 0%,var(--gold) 40%,#fff3cf 50%,var(--gold) 60%,var(--gold) 100%) 100% 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:goldSweep 6s linear infinite}
+  html.js .venue__name.fx-fill .line-mask>span{display:inline-block;color:transparent;-webkit-text-fill-color:transparent;-webkit-text-stroke:1.5px rgba(244,234,219,.55);background:linear-gradient(90deg,var(--bone) 0%,var(--bone) 62%,var(--gold-2) 100%) no-repeat 0 0/calc(var(--fill,0) * 1%) 100%;-webkit-background-clip:text;background-clip:text}
+}
+.brand .neon,.foot__brand .neon{animation:neonIdle 8s linear infinite}
+
+/* Cintas con velocidad de scroll */
+.marquee.is-js .marquee__t{animation:none;will-change:transform}
+
+/* Banda cinética */
+.exp{padding-bottom:calc(var(--sec) * .32)}
+.venues{padding-top:calc(var(--sec) * .5)}
+.kin{overflow:hidden;display:grid;gap:clamp(2px,.8vw,12px);padding-block:clamp(14px,2.4vw,36px);user-select:none;background:var(--ink)}
+.kin__r{display:flex;align-items:center;gap:.26em;width:max-content;white-space:nowrap;font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(58px,10.4vw,166px);line-height:1.02;letter-spacing:-.01em;color:var(--bone);will-change:transform}
+.kin__r i{font-style:normal;font-size:.3em;color:var(--gold)}
+.kin__r--out{color:transparent;-webkit-text-stroke:1.5px rgba(232,184,75,.75);margin-left:-62vw}
+.kin__r--out i{-webkit-text-stroke:0;color:var(--ember)}
+
+/* Sello giratorio de reserva */
+.spin{position:absolute;right:9%;top:clamp(-58px,-4.6vw,-34px);z-index:3;width:clamp(100px,9.6vw,136px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;color:#1a1206;background:linear-gradient(160deg,var(--gold-2),var(--gold) 55%,#d99a2b);box-shadow:0 24px 50px -18px rgba(0,0,0,.9),0 0 0 1px rgba(255,226,160,.4) inset;transition:transform .5s var(--ease),box-shadow .5s}
+.spin>svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 16s linear infinite}
+.spin text{font-family:var(--sans);font-size:9.4px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;fill:currentColor}
+.spin>i{width:38%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:#1a1206;color:var(--gold-2);transition:transform .5s var(--ease)}
+.spin>i svg{width:46%;height:46%;transform:rotate(-45deg)}
+.spin:hover{box-shadow:0 30px 60px -16px rgba(242,165,58,.55),0 0 0 1px rgba(255,226,160,.6) inset}
+.spin:hover>i{transform:scale(1.16) rotate(45deg)}
+.tilt--deep>.spin{transform:translateZ(84px)}
+@media(max-width:720px){.spin{top:-10px;right:3%}}
+
+/* Luz que sigue al cursor */
+.aura{position:fixed;left:0;top:0;z-index:60;width:640px;height:640px;margin:-320px 0 0 -320px;border-radius:50%;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(closest-side,rgba(242,165,58,.2),rgba(242,165,58,.07) 52%,transparent);opacity:0;transition:opacity .7s;will-change:transform}
+.aura.is-on{opacity:1}
+
+/* Inclinación 3D */
+.tilt{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) skewX(var(--sk,0deg));transition:transform .7s var(--ease)}
+.tilt.is-tilt{transition-duration:.14s}
+.tilt--deep{transform-style:preserve-3d}
+.tilt--deep>figure:nth-child(2){transform:translateZ(58px)}
+.drink.tilt::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(360px circle at var(--gx,50%) var(--gy,50%),rgba(255,236,190,.3),transparent 62%);opacity:0;transition:opacity .45s}
+.drink.is-tilt::before{opacity:1}
+.drink__p{transition:transform .5s var(--ease),background .3s,color .3s}
+.drink:hover .drink__p{transform:scale(1.1);background:var(--gold);color:#1a1206}
+.drink__b{transition:transform .6s var(--ease)}
+.drink:hover .drink__b{transform:translateY(-6px)}
+
+/* Entradas escalonadas */
+html.js .pop{opacity:0;transform:translate3d(0,44px,0) scale(.93);transition:opacity .7s var(--ease) var(--pd,0s),transform .95s var(--ease) var(--pd,0s)}
+html.js .pop.is-in{opacity:1;transform:none}
+
+/* Paneles, fútbol y preguntas */
+.panel.is-active img{animation:kb 15s ease-in-out 1.7s infinite alternate}
+.futbol .eyebrow::before{width:9px;height:9px;border-radius:50%;background:#ff4a3a;opacity:1;animation:live 1.6s ease-out infinite}
+@supports (interpolate-size:allow-keywords){
+  .qa{interpolate-size:allow-keywords}
+  .qa::details-content{height:0;overflow:hidden;transition:height .55s var(--ease),content-visibility .55s allow-discrete}
+  .qa[open]::details-content{height:auto}
+}
+
+/* Carta: pastilla deslizante y filas que entran una a una */
+.tabs{position:relative}
+.tabs__ink{position:absolute;left:0;top:0;border-radius:999px;background:linear-gradient(180deg,var(--gold-2),var(--gold));box-shadow:0 10px 28px -12px rgba(242,165,58,.9);pointer-events:none;opacity:0;transition:transform .6s var(--ease),width .6s var(--ease),opacity .3s}
+.tabs.has-ink .tab{z-index:1}
+.tabs.has-ink .tab[aria-selected="true"]{background:transparent;border-color:transparent}
+.it{animation:itIn .55s var(--ease) both;animation-delay:calc(var(--i,0) * .05s + var(--j,0) * .028s + .05s)}
+.it__n{transition:transform .4s var(--ease),color .3s}
+.it__dots{transition:border-color .3s}
+@media(hover:hover){
+  .it:hover .it__n{transform:translateX(9px);color:var(--gold-2)}
+  .it:hover .it__dots{border-color:var(--gold)}
+}
+
+/* Botones: flecha en círculo y borde de luz que da la vuelta */
+.btn--gold:has(>svg.arr){padding-right:11px}
+.btn--gold>svg.arr{width:36px;height:36px;padding:10px;border-radius:50%;background:#1a1206;color:var(--gold-2);transition:transform .5s var(--ease)}
+.btn--sm.btn--gold:has(>svg.arr){padding-right:8px}
+.btn--sm.btn--gold>svg.arr{width:30px;height:30px;padding:8px}
+.btn--gold:hover>svg.arr{transform:rotate(-45deg) scale(1.08)}
+.btn--ghost{border-color:transparent;background:linear-gradient(rgba(17,13,9,.5),rgba(17,13,9,.5)) padding-box,conic-gradient(from var(--ang),rgba(244,234,219,.2) 0deg,rgba(244,234,219,.2) 235deg,var(--gold-2) 310deg,rgba(244,234,219,.2) 360deg) border-box;animation:ang 4.2s linear infinite}
+
+@media(prefers-reduced-motion:reduce){
+  .hero__beam,.hero__title em .ch,.h-sec em,.brand .neon,.foot__brand .neon,.spin>svg,.panel.is-active img,.futbol .eyebrow::before,.it,.btn--ghost{animation:none}
+  .hero__title em .ch,.h-sec em{background-position:0 0}
+}
+
+/* ---------- Puntos M7 Tarragona ---------- */
+.puntos{padding-block:var(--sec);background:linear-gradient(180deg,var(--ink) 0%,var(--ink-2) 20%,var(--ink-2) 80%,var(--ink) 100%)}
+.puntos .lead{margin-top:22px}
+.puntos__qr{display:flex;gap:18px;align-items:flex-start;margin-top:34px;max-width:760px;padding:22px 24px;border:1px solid rgba(232,184,75,.45);border-radius:18px;background:rgba(232,184,75,.07)}
+.puntos__qr svg{flex:none;width:40px;height:40px;color:var(--gold)}
+.puntos__qr p{margin:0;color:var(--mute);line-height:1.6}
+.puntos__qr b{display:block;color:var(--bone);font-weight:500;font-size:1.08em;margin-bottom:4px}
+.puntos__grid{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.prem{display:flex;flex-direction:column;gap:8px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--stone);transition:border-color .4s,transform .5s var(--ease)}
+.prem:hover{border-color:var(--line-2);transform:translateY(-3px)}
+.prem b{font-family:var(--display);font-weight:600;text-transform:uppercase;font-size:24px;letter-spacing:.01em;line-height:1.1}
+.prem span{color:var(--mute);font-size:15px;line-height:1.55;flex:1}
+.prem em{align-self:flex-start;margin-top:8px;font-style:normal;font-size:13px;font-weight:600;letter-spacing:.08em;color:#1a1206;background:linear-gradient(180deg,var(--gold-2),var(--gold));padding:6px 12px;border-radius:999px}
+
 @media(prefers-reduced-motion:reduce){
   .grain{animation:none}
   .marquee__t{animation-duration:120s}
   html{scroll-behavior:auto}
 }
 @media print{.nav,.mbar,.ck,.grain,.cursor,.splash,.progress,.totop{display:none!important}body{background:#fff;color:#000}}
+
+/* =====================================================================
+   Identidad Instagram (dic. 2026)
+   Acento por local, itálicas de acento en titulares, familias de shisha
+   con color y contraste de textos pequeños. Es una capa aparte: se puede
+   quitar entera sin tocar el resto.
+   ===================================================================== */
+:root{--green:#37e08b;--faint:rgba(244,234,219,.52)}
+
+/* Titulares: Oswald en mayúsculas + palabra de acento en serif itálica dorada */
+.h-sec em{font-family:var(--serif);font-style:italic;font-weight:500;text-transform:none;font-size:1.16em;line-height:1;letter-spacing:-.025em;font-variation-settings:"opsz" 96;display:inline-block;padding:0 .12em .14em .02em;margin:0 -.12em -.14em -.02em}
+.h-sec .line-mask{padding-bottom:.2em;margin-bottom:-.2em}
+
+/* Números editoriales de las cuatro tarjetas */
+.panel__n{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.3vw,36px);line-height:1;letter-spacing:-.02em;top:20px}
+
+/* Cada local con su acento: Salou verde/terraza, Tarragona ámbar/piedra */
+#salou,.rcard--salou{--acc:var(--green)}
+#tarragona,.rcard--tgn{--acc:var(--amber)}
+.venue__n{display:flex;align-items:center;gap:12px;color:var(--acc,var(--gold))}
+.venue__n::before{content:"";flex:none;width:28px;height:1px;background:currentColor;box-shadow:0 0 10px currentColor}
+.venue__media{isolation:isolate}
+.venue__media::before{content:"";position:absolute;inset:-12%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc,var(--gold)) 17%,transparent),transparent 74%)}
+.venue .facts dd a{background-image:linear-gradient(var(--acc,var(--gold)),var(--acc,var(--gold)))}
+.venue .facts dd a:hover,.venue .link:hover{color:var(--acc,var(--gold))}
+.rcard small{color:var(--acc,var(--gold))}
+.rcard:hover{border-color:var(--acc,var(--gold))}
+.rcard::before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--acc,var(--amber)) 20%,transparent),transparent 60%)}
+
+/* Familias de shisha: un punto de color suave por familia, sin arcoíris */
+.flav__t::before{content:"";display:inline-block;width:.2em;height:.2em;border-radius:50%;margin-right:.3em;vertical-align:.3em;background:var(--fam,var(--gold));box-shadow:0 0 0 .08em color-mix(in srgb,var(--fam,var(--gold)) 24%,transparent)}
+.flav .chip:hover{border-color:var(--fam,var(--gold));background:color-mix(in srgb,var(--fam,var(--gold)) 10%,transparent)}

@@ -4,23 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>M7 Lounge · Shishas y cócteles en Salou y Tarragona</title>
-<meta name="description" content="M7 Lounge: shishas premium, cócteles de autor, terraza y fútbol en directo. Dos locales, en Salou (Carrer Major, 7) y Tarragona (Carrer de la Nau, 12). Abierto cada día desde las 17:00. Reserva por WhatsApp.">
+<meta name="description" content="M7 Lounge: shishas, cócteles, terraza y fútbol en directo. Dos locales, en Salou y Tarragona. Abierto cada día desde las 17:00. Reserva por WhatsApp.">
 <meta name="theme-color" content="#0a0806">
 <meta name="color-scheme" content="dark">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="M7 Lounge">
 <meta property="og:title" content="M7 Lounge · Shishas y cócteles en Salou y Tarragona">
-<meta property="og:description" content="Shishas premium, cócteles de autor, terraza y fútbol en directo. Abierto cada día desde las 17:00.">
+<meta property="og:description" content="M7 Lounge: shishas, cócteles, terraza y fútbol en directo. Dos locales, en Salou y Tarragona. Abierto cada día desde las 17:00. Reserva por WhatsApp.">
 <meta property="og:image" content="assets/img/og-cover.jpg">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/bodoni-moda-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/hero-poster.webp" as="image" fetchpriority="high">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="styles.css?v=20261110">
+<link rel="stylesheet" href="styles.css?v=202612152338">
+<link rel="stylesheet" href="local.css?v=202612152338">
+<link rel="stylesheet" href="navidad.css?v=202612152338">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"BarOrPub","name":"M7 Lounge Salou","image":"assets/img/og-cover.jpg","servesCuisine":"Cócteles y shishas","priceRange":"€€","telephone":"+34682078809",
@@ -34,9 +30,8 @@
 ]}
 </script>
 </head>
-<body>
+<body class="p-index">
 <a class="skip" href="#main">Saltar al contenido</a>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
   <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M6 10l6-6 6 6"/></symbol>
@@ -50,109 +45,53 @@
   <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5.100-1.300A10 10 0 1 0 12 2zm0 18.200a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3 .8.800-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.200-.100-1.500-.700-1.700-.800-.200-.100-.400-.100-.600.100-.200.200-.700.800-.800 1-.100.200-.300.200-.500.100-.200-.100-1-.400-1.900-1.200-.700-.600-1.200-1.400-1.300-1.600-.100-.200 0-.400.100-.500l.400-.400c.100-.100.200-.300.200-.400.100-.200 0-.300 0-.400l-.800-1.800c-.200-.500-.400-.400-.600-.400h-.500c-.200 0-.400.100-.600.300-.200.200-.800.800-.800 1.900s.800 2.200.900 2.400c.100.200 1.600 2.500 4 3.500.600.200 1 .400 1.300.500.600.200 1.100.200 1.500.100.500-.100 1.500-.600 1.700-1.200.200-.600.200-1.100.100-1.200-.100-.100-.200-.200-.400-.300z"/></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.300" cy="6.700" r=".9" fill="currentColor" stroke="none"/></symbol>
 </svg>
-
-<div class="splash" data-splash aria-hidden="true">
-  <div class="splash__in"><span class="neon">M7</span><span class="splash__bar"></span><small>Salou · Tarragona</small></div>
-</div>
 <div class="grain" aria-hidden="true"></div>
 <div class="progress" data-progress aria-hidden="true"></div>
-<div class="cursor" data-cursor aria-hidden="true"><i data-label="Ver"></i></div>
-
 <header class="nav" data-nav>
-  <a class="brand" href="#top" aria-label="M7 Lounge, inicio"><span class="neon">M7</span><small>Lounge</small></a>
+  <a class="brand" href="index.html" aria-label="M7 Lounge, inicio"><span class="neon">M7</span><img class="brand__l" src="assets/img/logo-lounge-1.webp" alt="" width="345" height="166"></a>
   <nav class="nav__links" aria-label="Principal">
-    <a href="#nosotros">Nosotros</a>
-    <a href="#locales">Locales</a>
-    <a href="#cocteles">Cócteles</a>
-    <a href="#shishas">Shishas</a>
-    <a href="#carta">Carta</a>
-    <a href="#galeria">Galería</a>
+    <a href="carta.html">Carta</a>
+    <a href="locales.html">Locales</a>
+    <a href="puntos.html">M7 Club</a>
+    <a href="nosotros.html">Nosotros</a>
   </nav>
   <div class="nav__cta">
-    <button class="btn btn--gold btn--sm" type="button" data-reserve>Reservar</button>
+    <a class="btn btn--gold btn--sm" href="reservas.html">Reservar</a>
     <button class="burger" type="button" data-burger aria-expanded="false" aria-controls="mnav" aria-label="Abrir menú"><span></span><span></span></button>
   </div>
 </header>
-
 <div class="mnav" id="mnav" data-mnav aria-hidden="true">
   <nav class="mnav__links" aria-label="Menú móvil">
-    <a href="#nosotros" style="--i:0"><small>01</small>Nosotros</a>
-    <a href="#locales" style="--i:1"><small>02</small>Locales</a>
-    <a href="#cocteles" style="--i:2"><small>03</small>Cócteles</a>
-    <a href="#shishas" style="--i:3"><small>04</small>Shishas</a>
-    <a href="#carta" style="--i:4"><small>05</small>Carta</a>
-    <a href="#galeria" style="--i:5"><small>06</small>Galería</a>
-    <a href="#reservar" style="--i:6"><small>07</small>Reservar</a>
+    <a href="carta.html" style="--i:0"><b>Carta</b><svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+    <a href="locales.html" style="--i:1"><b>Locales</b><svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+    <a href="puntos.html" style="--i:2"><b>M7 Club</b><svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+    <a href="nosotros.html" style="--i:3"><b>Nosotros</b><svg aria-hidden="true"><use href="#i-arr"/></svg></a>
+    <a href="reservas.html" style="--i:4"><b>Reservas</b><svg aria-hidden="true"><use href="#i-arr"/></svg></a>
   </nav>
   <div class="mnav__foot">
     <div><a href="https://www.instagram.com/m7_lounge/" target="_blank" rel="noopener">@m7_lounge</a><a href="https://www.instagram.com/m7_tarragona/" target="_blank" rel="noopener">@m7_tarragona</a></div>
     <div><a href="tel:+34682078809">Salou · 682 078 809</a><a href="tel:+34656997896">Tarragona · 656 99 78 96</a></div>
   </div>
 </div>
-
 <main id="main">
-
-<!-- ================= HERO ================= -->
-<section class="hero" id="top">
-  <div class="hero__media" data-hero-media>
-    <img src="assets/img/hero-poster.webp" alt="Sala de M7 Lounge Tarragona: arcos de piedra, neones ámbar y una cachimba sobre la mesa" fetchpriority="high" width="1376" height="768">
-    <video data-hero-video muted loop playsinline preload="none" poster="assets/img/hero-poster.webp" aria-hidden="true" data-src="assets/video/hero.mp4"></video>
-  </div>
-  <div class="hero__shade"></div>
-  <div class="hero__in">
-    <p class="eyebrow" data-hero style="--d:.3s">Shisha &amp; Cocktail Lounge</p>
-    <h1 class="hero__title" data-chars aria-label="M7 Lounge, Salou y Tarragona">M7 Lounge<em>Salou &amp; Tarragona</em></h1>
-    <p class="hero__sub" data-hero style="--d:.85s">Shishas bien preparadas, cócteles hechos como toca y noches sin prisa.</p>
-    <div class="hero__cta" data-hero style="--d:1s">
-      <button class="btn btn--gold" type="button" data-reserve data-magnetic>Reservar mesa <svg class="arr"><use href="#i-arr"/></svg></button>
-      <a class="btn btn--ghost" href="#carta" data-magnetic>Ver la carta</a>
-    </div>
-  </div>
-  <div class="hero__foot" data-hero style="--d:1.2s">
-    <a class="open" href="#salou" data-open><span>Salou<i> · Carrer Major, 7</i></span><b><i class="dot"></i><span data-open-text>Cada día desde las 17:00</span></b></a>
-    <a class="scrollcue" href="#nosotros" aria-label="Seguir bajando"><span>Desliza</span><i></i></a>
-    <a class="open" href="#tarragona" data-open><span>Tarragona<i> · Carrer de la Nau, 12</i></span><b><i class="dot"></i><span data-open-text>Cada día desde las 17:00</span></b></a>
-  </div>
-</section>
-
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__t"><span>Shishas premium</span><span>✦</span><span>Cócteles de autor</span><span>✦</span><span>Terraza climatizada</span><span>✦</span><span>Fútbol en directo</span><span>✦</span><span>Buena música</span><span>✦</span><span>Hasta las tres</span><span>✦</span></div>
-  <div class="marquee__t"><span>Shishas premium</span><span>✦</span><span>Cócteles de autor</span><span>✦</span><span>Terraza climatizada</span><span>✦</span><span>Fútbol en directo</span><span>✦</span><span>Buena música</span><span>✦</span><span>Hasta las tres</span><span>✦</span></div>
-</div>
-
-<!-- ================= NOSOTROS ================= -->
-<section class="manifesto" id="nosotros">
-  <div class="wrap">
-    <p class="eyebrow" data-reveal>Sobre nosotros</p>
-    <p class="manifesto__text" data-words>Nacimos en Salou con una idea simple: un sitio donde sentarse <em>sin prisa</em>, con una shisha bien preparada y un cóctel <em>hecho como toca.</em></p>
-
-    <div class="manifesto__grid">
-      <div class="collage">
-        <figure data-clip><img src="assets/img/tgn-vinilos.webp" alt="Pared de vinilos iluminados en M7 Tarragona" loading="lazy" data-parallax=".08" width="1012" height="1800"></figure>
-        <figure data-clip style="--d:.25s"><img src="assets/img/amb-copa-mano.webp" alt="Una mano deja un cóctel rojo sobre la mesa" loading="lazy" width="928" height="1152"></figure>
-        <span class="collage__tag">Desde Salou</span>
-      </div>
-      <div>
-        <p class="lead" data-reveal>Luz baja, buena música y un equipo que te trata como en casa. Hoy somos dos locales, Salou y Tarragona, con la misma barra, la misma carta de sabores y las mismas ganas de que te quedes hasta el cierre.</p>
-        <div class="stats" data-reveal style="--d:.15s">
-          <div class="stat"><b><span data-count="2">2</span></b><span>Locales</span></div>
-          <div class="stat"><b>+<span data-count="50">50</span></b><span>Sabores</span></div>
-          <div class="stat"><b><span data-count="5.0" data-dec="1">5,0</span><svg><use href="#i-star"/></svg></b><span>En Google</span></div>
-        </div>
-      </div>
+<section class="walk walk--hero" data-portada aria-label="M7 Lounge">
+  <div class="sc sc--pasillo">
+    <div class="sc__cam" data-cam><video data-hero autoplay muted loop playsinline preload="auto" poster="assets/img/barman-poster-3.webp" aria-hidden="true" tabindex="-1"><source src="assets/video/barman-3.mp4" type="video/mp4"></video></div>
+    <div class="sc__txt portada" data-txt>
+      <h1 class="t3d" data-t3d><span class="sr">M7 Lounge, Salou &amp; Tarragona</span><span class="t3d__g" aria-hidden="true"><img src="assets/img/titulo3d.webp" width="2300" height="741" alt="" fetchpriority="high"><img class="t3d__l" src="assets/img/titulo3d-luz-a.webp" alt="" width="2300" height="741"><img class="t3d__l t3d__l--b" src="assets/img/titulo3d-luz-b.webp" alt="" width="2300" height="741"></span></h1>
+      <p class="portada__p">Conoce nuestro lounge de shishas y cócteles</p>
+      <div class="walk__cta"><a class="btn btn--gold" href="reservas.html">Reservar mesa<svg class="go" aria-hidden="true"><use href="#i-arr"/></svg></a><a class="btn btn--ghost" href="carta.html">Ver la carta</a></div>
+      <a class="aviso" href="#navidad" data-aviso><img src="assets/img/regalo-mini.webp" width="240" height="223" alt=""><span><b>Sorteo de Navidad</b><i>En directo el 23/12</i></span><em>Ver</em></a>
     </div>
   </div>
 </section>
-
-<!-- ================= EXPERIENCIA ================= -->
-<section class="exp" id="experiencia">
+<div class="pared"><div class="gui gui--esquina " aria-hidden="true"><img src="assets/img/gui-esquina.webp" width="1490" height="1296" alt="" loading="lazy"><img class="t3d__l" src="assets/img/gui-esquina-luz-a.webp" alt="" loading="lazy" width="1490" height="1296"><img class="t3d__l t3d__l--b" src="assets/img/gui-esquina-luz-b.webp" alt="" loading="lazy" width="1490" height="1296"></div><div class="gui gui--corona " aria-hidden="true"><img src="assets/img/gui-corona.webp" width="900" height="1092" alt="" loading="lazy"><img class="t3d__l" src="assets/img/gui-corona-luz-a.webp" alt="" loading="lazy" width="900" height="1092"><img class="t3d__l t3d__l--b" src="assets/img/gui-corona-luz-b.webp" alt="" loading="lazy" width="900" height="1092"></div></div><section class="exp" id="experiencia">
   <div class="wrap">
     <div class="sec-head sec-head--split">
       <div>
         <p class="eyebrow" data-reveal>La experiencia</p>
         <h2 class="h-sec" data-lines><span class="line-mask"><span>Cuatro motivos</span></span><span class="line-mask" style="--i:1"><span>para <em>quedarse</em></span></span></h2>
       </div>
-      <p class="lead" data-reveal style="--d:.15s">Vienes a por una cosa y acabas quedándote por las otras tres.</p>
     </div>
     <div class="panels" data-panels data-reveal>
       <article class="panel is-active" tabindex="0">
@@ -177,15 +116,74 @@
       </article>
     </div>
   </div>
-</section>
-
-<!-- ================= LOCALES ================= -->
-<section class="venues" id="locales">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow" data-reveal>Dónde estamos</p>
-      <h2 class="h-sec" data-lines><span class="line-mask"><span>Dos locales,</span></span><span class="line-mask" style="--i:1"><span><em>una misma noche</em></span></span></h2>
+</section><section class="navi" id="navidad" data-navi aria-label="Navidad en M7">
+  <div class="navi__esc">
+    <div class="navi__txt">
+      <h2><span><b class="brillo" data-t="Navidad">Navidad</b></span><span><b>en M7</b></span></h2>
+      <p class="navi__p">Os invitamos a pasar la Navidad con nosotros</p>
+      <a class="btn btn--gold" href="reservas.html">Reservar mesa</a>
     </div>
+    <div class="navi__arcos">
+      <div class="arco-w"><figure class="arco"><img src="assets/img/nav-arbol.webp" alt="Cachimbas de M7 Tarragona con el árbol de Navidad detrás" loading="lazy" width="800" height="1333"></figure></div>
+      <div class="arco-w"><figure class="arco"><img src="assets/img/nav-estante.webp" alt="Estantería de M7 Tarragona con cascanueces y osos navideños" loading="lazy" width="800" height="1326"></figure><div class="gui gui--arco " aria-hidden="true"><img src="assets/img/gui-arco.webp" width="1000" height="1071" alt="" loading="lazy"><img class="t3d__l" src="assets/img/gui-arco-luz-a.webp" alt="" loading="lazy" width="1000" height="1071"><img class="t3d__l t3d__l--b" src="assets/img/gui-arco-luz-b.webp" alt="" loading="lazy" width="1000" height="1071"></div></div>
+      <div class="arco-w"><figure class="arco"><img src="assets/img/nav-barra.webp" alt="Barra de M7 Tarragona decorada con guirnaldas" loading="lazy" width="800" height="1185"></figure><a class="poste" href="#sorteo" aria-label="Ir al sorteo"><img src="assets/img/poste-sorteo.webp" width="560" height="1971" alt="" loading="lazy"></a></div>
+    </div>
+    <img class="nieve" src="assets/img/nieve-suelo.webp" width="2300" height="370" alt="" loading="lazy">
+    <img class="senal" src="assets/img/senal-santa-stop.webp" width="620" height="1594" alt="Señal Santa stop here" loading="lazy">
+    <button class="cartel" type="button" data-cartel aria-label="Ver el sorteo de Navidad en grande"><img class="cartel__f" src="assets/img/flecha-sorteo.webp" width="520" height="280" alt="" loading="lazy"><span><img src="assets/img/post-sorteo-p.webp" width="432" height="540" alt="Sorteo de Navidad, 5 premios: Apple Watch, AirPods, televisión, freidora de aire y cesta navideña"></span></button>
+    <div class="navi__globo" aria-hidden="true"><img src="assets/img/nav-globo.webp" alt="" width="500" height="1338"></div>
+  </div>
+</section>
+<dialog class="post" data-post aria-label="Sorteo de Navidad"><div class="post__in"><img src="assets/img/post-sorteo.webp" width="1080" height="1350" alt="Sorteo de Navidad, 5 premios: Apple Watch, AirPods, televisión, freidora de aire y cesta navideña" loading="lazy"><div class="post__b"><a class="btn btn--gold" href="#sorteo" data-post-ir>Cómo participar</a><button class="btn btn--ghost" type="button" data-post-x>Cerrar</button></div></div></dialog>
+<section class="sorteo" id="sorteo" data-sorteo aria-labelledby="sorteo-t">
+  <div class="wrap sorteo__in">
+    <button class="regalo" type="button" data-regalo aria-expanded="false" aria-controls="premios" aria-label="Abrir el regalo">
+      <span class="regalo__luz" aria-hidden="true"></span>
+      <img class="regalo__caja" src="assets/img/regalo-caja.webp" width="1100" height="1100" alt="" loading="lazy">
+      <img class="regalo__tapa" src="assets/img/regalo-tapa.webp" width="1100" height="1100" alt="" loading="lazy">
+      <img class="regalo__todo" src="assets/img/regalo.webp" width="1100" height="1100" alt="Regalo vestido de Papá Noel" loading="lazy">
+    </button>
+    <div class="sorteo__txt">
+      <h2 id="sorteo-t">Sorteo de <b>Navidad</b></h2>
+      <p class="sorteo__p">En directo el 23 de diciembre, en M7 Tarragona.</p>
+      <ol class="sorteo__l" id="premios"><li style="--i:0"><i>1.º</i><b>Apple Watch</b><span class="premio"><img src="assets/img/premio-watch.webp" width="230" height="268" alt="" loading="lazy"></span></li><li style="--i:1"><i>2.º</i><b>AirPods</b><span class="premio"><img src="assets/img/premio-airpods.webp" width="356" height="471" alt="" loading="lazy"></span></li><li style="--i:2"><i>3.º</i><b>Tele</b><span class="premio"><img src="assets/img/premio-tele.webp" width="357" height="240" alt="" loading="lazy"></span></li><li style="--i:3"><i>4.º</i><b>Freidora de aire</b><span class="premio"><img src="assets/img/premio-freidora.webp" width="265" height="295" alt="" loading="lazy"></span></li><li style="--i:4"><i>5.º</i><b>Cesta navideña</b><span class="premio"><img src="assets/img/premio-cesta.webp" width="265" height="316" alt="" loading="lazy"></span></li></ol>
+      <p class="sorteo__c"><b>1 papeleta</b> por cada 50 € de consumición o por 500 puntos del M7 Club.</p>
+      <div class="sorteo__b"><a class="btn btn--gold" href="https://m7-tarragona.kivly.store/" target="_blank" rel="noopener">Únete al M7 Club</a><a class="btn btn--ghost" href="puntos.html">Ver el M7 Club</a></div>
+      <p class="sorteo__n">Los premios se recogen en el local desde el 25 de diciembre.</p>
+    </div>
+  </div>
+</section><section class="walk" data-walk aria-label="Rótulo y barra de M7 Lounge">
+  <div class="walk__stage">
+    <div class="sc sc--rotulo" data-sc="rotulo">
+      <div class="sign" data-sign role="img" aria-label="Rótulo circular M7 Lounge, con hiedra y las letras encendidas">
+        <img class="sign__off" src="assets/img/rotulo-off.webp" alt="" width="1376" height="768">
+        <img class="sign__on" src="assets/img/rotulo-on.webp" alt="" width="1376" height="768">
+      </div>
+      <div class="aro" data-txt data-aro>
+        <nav aria-label="Qué quieres ver">
+          <a class="aro__o aro__o--i" href="#salou" data-giro="-1"><b>Salou</b><small>Carrer Major, 7</small></a>
+          <a class="aro__o aro__o--c" href="reservas.html" data-giro="0"><b>Reservar</b><small>Por WhatsApp</small></a>
+          <a class="aro__o aro__o--d" href="#tarragona" data-giro="1"><b>Tarragona</b><small>Carrer de la Nau, 12</small></a>
+        </nav>
+        <span class="badge" data-open><i class="dot"></i><span data-open-text>Cada día desde las 17:00</span></span>
+      </div>
+    </div>
+    <div class="sc sc--barra" data-sc="barra">
+      <div class="sc__cam" data-cam><picture class=""><source media="(max-aspect-ratio:4/5)" srcset="assets/img/rec-barra-v.webp"><img src="assets/img/rec-barra-h.webp" alt="Barra de M7 Tarragona con las botellas, las copas colgadas y los taburetes" loading="lazy" width="1376" height="768"></picture></div>
+      <div class="pide" data-txt data-pide>
+        <div class="pide__izq">
+          <h2 class="h-sec pide__h">¿Qué te <em>ponemos?</em></h2>
+          <div class="pide__foto" aria-hidden="true"><img src="assets/img/coc-margarita.webp" alt="" loading="lazy" class=is-on width="1328" height="1760"><img src="assets/img/shisha-corona.webp" alt="" loading="lazy" width="928" height="1152"><img src="assets/img/coc-daiquiri-fresa.webp" alt="" loading="lazy" width="1328" height="1760"><img src="assets/img/amb-brindis.webp" alt="" loading="lazy" width="928" height="1152"><img src="assets/img/tgn-mesa-mojito.webp" alt="" loading="lazy" width="1012" height="1800"></div>
+        </div>
+        <nav class="pide__l" aria-label="Apartados"><a href="carta.html" class=is-on><b>Carta</b><small>Todo, con precios</small><svg aria-hidden="true"><use href="#i-arr"/></svg></a><a href="carta.html#shishas"><b>Shishas</b><small>Más de cincuenta sabores, desde 15 €</small><svg aria-hidden="true"><use href="#i-arr"/></svg></a><a href="carta.html#cocteles"><b>Cócteles</b><small>Más de 40 en carta</small><svg aria-hidden="true"><use href="#i-arr"/></svg></a><a href="puntos.html"><b>M7 Club</b><small>Tus puntos, en M7 Tarragona</small><svg aria-hidden="true"><use href="#i-arr"/></svg></a><a href="reservas.html"><b>Reservas</b><small>Por WhatsApp, con el local</small><svg aria-hidden="true"><use href="#i-arr"/></svg></a></nav>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="tubo" aria-hidden="true"><img src="assets/img/tubo-cueva.webp" width="2598" height="954" alt="" loading="lazy"></div>
+<section class="venues venues--home" id="locales">
+  <div class="wrap">
+    <h2 class="sr">Nuestros locales</h2>
 
     <article class="venue" id="salou">
       <div class="venue__media">
@@ -214,7 +212,7 @@
 
     <article class="venue venue--flip" id="tarragona">
       <div class="venue__media">
-        <figure data-clip><img src="assets/img/tgn-sala.webp" alt="Sala de M7 Lounge Tarragona con arcos de piedra y neones" loading="lazy" data-parallax=".1" width="1012" height="1800"></figure>
+        <figure data-clip><img src="assets/img/rec-sala-v.webp" alt="Sala de M7 Lounge Tarragona con sus arcos de piedra" loading="lazy" data-parallax=".1" width="768" height="1486"></figure>
         <figure data-clip style="--d:.25s"><img src="assets/img/tgn-luna.webp" alt="Luna iluminada sobre el banco de M7 Tarragona" loading="lazy" width="1012" height="1800"></figure>
       </div>
       <div>
@@ -238,237 +236,14 @@
     </article>
   </div>
 </section>
-
-<!-- ================= CÓCTELES ================= -->
-<section class="rail" id="cocteles" data-rail>
-  <div class="rail__sticky">
-    <div class="wrap rail__head">
-      <div>
-        <p class="eyebrow" data-reveal>De la barra</p>
-        <h2 class="h-sec" data-lines><span class="line-mask"><span>Cócteles <em>de la casa</em></span></span></h2>
-      </div>
-      <div class="rail__hint" data-reveal><span>Desliza</span><span class="rail__bar"><i data-rail-bar></i></span><span data-rail-count>01 / 07</span></div>
-    </div>
-    <div class="rail__track" data-rail-track>
-      <article class="drink">
-        <img src="assets/img/coc-daiquiri-fresa.webp" alt="Cóctel Daiquiri Fresa de M7 Lounge" loading="lazy" width="1328" height="1760">
-        <span class="drink__n">01</span><span class="drink__p">10,00€</span>
-        <div class="drink__b"><h3 class="drink__t">Daiquiri Fresa</h3><p class="drink__d">Ron, fresa, jugo de limón y licor de naranja, bien frío.</p></div>
-      </article>
-      <article class="drink">
-        <img src="assets/img/coc-espresso-martini.webp" alt="Cóctel Expresso Martini de M7 Lounge" loading="lazy" width="1328" height="1760">
-        <span class="drink__n">02</span><span class="drink__p">8,50€</span>
-        <div class="drink__b"><h3 class="drink__t">Expresso Martini</h3><p class="drink__d">Café, almíbar, vodka y licor de café.</p></div>
-      </article>
-      <article class="drink">
-        <img src="assets/img/coc-margarita.webp" alt="Cóctel Margarita de M7 Lounge" loading="lazy" width="1328" height="1760">
-        <span class="drink__n">03</span><span class="drink__p">8,50€</span>
-        <div class="drink__b"><h3 class="drink__t">Margarita</h3><p class="drink__d">Jugo de limón, almíbar, tequila y licor de naranja.</p></div>
-      </article>
-      <article class="drink">
-        <img src="assets/img/coc-pina-colada.webp" alt="Cóctel Piña Colada de M7 Lounge" loading="lazy" width="1328" height="1760">
-        <span class="drink__n">04</span><span class="drink__p">9,00€</span>
-        <div class="drink__b"><h3 class="drink__t">Piña Colada</h3><p class="drink__d">Piña, leche condensada, ron blanco, malibú y sirope de coco.</p></div>
-      </article>
-      <article class="drink">
-        <img src="assets/img/coc-cosmopolitan.webp" alt="Cóctel Cosmopolitan de M7 Lounge" loading="lazy" width="1328" height="1760">
-        <span class="drink__n">05</span><span class="drink__p">10,00€</span>
-        <div class="drink__b"><h3 class="drink__t">Cosmopolitan</h3><p class="drink__d">Lima, licor de mora y frambuesa, fresa, vodka y naranja.</p></div>
-      </article>
-      <article class="drink">
-        <img src="assets/img/coc-daiquiri-mango.webp" alt="Cóctel Daiquiri Mango de M7 Lounge" loading="lazy" width="1328" height="1760">
-        <span class="drink__n">06</span><span class="drink__p">10,00€</span>
-        <div class="drink__b"><h3 class="drink__t">Daiquiri Mango</h3><p class="drink__d">Ron, mango, jugo de limón y licor de naranja.</p></div>
-      </article>
-      <article class="drink">
-        <img src="assets/img/coc-crema.webp" alt="Cóctel Baby 43 de M7 Lounge" loading="lazy" width="1328" height="1760">
-        <span class="drink__n">07</span><span class="drink__p">8,00€</span>
-        <div class="drink__b"><h3 class="drink__t">Baby 43</h3><p class="drink__d">Licor 43, licor de café, Baileys y leche.</p></div>
-      </article>
-      <article class="drink drink--end">
-        <p>Y más de cuarenta<br>esperando en la carta</p>
-        <a class="btn btn--gold btn--sm" href="#carta">Ver la carta <svg class="arr"><use href="#i-arr"/></svg></a>
-      </article>
-    </div>
-    <p class="wrap rail__note">Todos preparados en barra. Pregunta por las opciones sin alcohol.</p>
-  </div>
-</section>
-
-<!-- ================= SHISHAS ================= -->
-<section class="shishas" id="shishas">
-  <div class="wrap">
-    <div class="sec-head sec-head--split">
-      <div>
-        <p class="eyebrow" data-reveal>Carta de sabores</p>
-        <h2 class="h-sec" data-lines><span class="line-mask"><span>Shishas</span></span><span class="line-mask" style="--i:1"><span><em>con mimo</em></span></span></h2>
-      </div>
-      <p class="lead" data-reveal style="--d:.15s">Cinco familias de sabor y más de cincuenta mezclas. Si no sabes por dónde empezar, dinos qué te apetece y la montamos a tu gusto.</p>
-    </div>
-    <div class="sh" data-sh>
-      <div class="sh__visual" aria-hidden="true">
-        <img src="assets/img/shisha-corona.webp" alt="" loading="lazy" class="on" width="928" height="1152">
-        <img src="assets/img/shisha-cristal.webp" alt="" loading="lazy" width="928" height="1152">
-        <img src="assets/img/shisha-pareja.webp" alt="" loading="lazy" width="928" height="1152">
-        <img src="assets/img/shisha-campana.webp" alt="" loading="lazy" width="928" height="1152">
-        <img src="assets/img/shisha-mastil.webp" alt="" loading="lazy" width="928" height="1152">
-        <span class="sh__count"><span data-sh-n>01</span><small>/ 05</small></span>
-      </div>
-      <div class="sh__list">
-        <article class="flav on" data-flav>
-          <figure><img src="assets/img/shisha-corona.webp" alt="Cachimba de M7 Lounge" loading="lazy" width="928" height="1152"></figure>
-          <div class="flav__h"><h3 class="flav__t">Afrutado</h3><span class="flav__p">15€</span></div>
-          <p class="flav__d">Fruta madura, hielo y mezclas tropicales. La familia más pedida.</p>
-          <ul class="chips"><li class="chip">Love<small>Maracuyá, melón, menta y sandía</small></li><li class="chip">Lady Killer<small>Mango, melocotón, menta y hielo</small></li><li class="chip">Carnival<small>Fruta exótica</small></li><li class="chip">Uff<small>Sandía fresca</small></li><li class="chip">Euphoria<small>Melón dulce</small></li><li class="chip">Miss Jossy<small>Fresa y frambuesa</small></li><li class="chip">Clipporizz<small>Fresa, arándanos, frambuesa y cereza</small></li><li class="chip">Ice Kaktuz<small>Frescor al tuno</small></li><li class="chip">Africa Queen<small>16 frutas</small></li><li class="chip">Winter is Coming<small>Fruta del dragón / pitahaya</small></li><li class="chip">Blue Iss<small>Arándano y hielo</small></li><li class="chip">Huracán<small>Frutos silvestres</small></li><li class="chip">Big Boy<small>Sandía y hielo</small></li><li class="chip">Purplee<small>Fresa y frambuesa</small></li></ul>
-        </article>
-        <article class="flav" data-flav>
-          <figure><img src="assets/img/shisha-cristal.webp" alt="Cachimba de M7 Lounge" loading="lazy" width="928" height="1152"></figure>
-          <div class="flav__h"><h3 class="flav__t">Cítrico</h3><span class="flav__p">15€</span></div>
-          <p class="flav__d">Pomelo, limón y mandarina: frescas, vivas y con un punto ácido.</p>
-          <ul class="chips"><li class="chip">Pomaye<small>Pomelo y maracuyá</small></li><li class="chip">4B Limón<small>Limón dulce</small></li><li class="chip">Kaktuz Limón<small>Frescor con limón</small></li><li class="chip">Bloody Punch<small>Pomelo y naranja</small></li><li class="chip">Rimshot<small>Mandarina</small></li><li class="chip">Pablo<small>Lima y arándano seco</small></li></ul>
-        </article>
-        <article class="flav" data-flav>
-          <figure><img src="assets/img/shisha-pareja.webp" alt="Cachimba de M7 Lounge" loading="lazy" width="928" height="1152"></figure>
-          <div class="flav__h"><h3 class="flav__t">Dulces</h3><span class="flav__p">15€</span></div>
-          <p class="flav__d">Tarta de queso, galleta, coco. Postre en forma de humo.</p>
-          <ul class="chips"><li class="chip">White Cake<small>Tarta de queso</small></li><li class="chip">Winter Edition<small>Galleta de mantequilla</small></li><li class="chip">Kaffayayo<small>Coco</small></li><li class="chip">White Cake Limón<small>Tarta de queso con limón</small></li><li class="chip">White Cake Coco<small>Tarta de queso de coco</small></li><li class="chip">Bono<small>Frapuccino</small></li></ul>
-        </article>
-        <article class="flav" data-flav>
-          <figure><img src="assets/img/shisha-campana.webp" alt="Cachimba de M7 Lounge" loading="lazy" width="928" height="1152"></figure>
-          <div class="flav__h"><h3 class="flav__t">Mentoladas</h3><span class="flav__p">15€</span></div>
-          <p class="flav__d">Menta dulce y fruta. Limpias, frías y fáciles de fumar.</p>
-          <ul class="chips"><li class="chip">Old School<small>Uva y menta</small></li><li class="chip">Rasberry Mint<small>Frambuesa y menta</small></li><li class="chip">Sexy Green<small>Menta dulce</small></li><li class="chip">Limón Mint<small>Limón y menta dulce</small></li><li class="chip">Doble Apple Mint<small>Doble manzana, anís y menta</small></li></ul>
-        </article>
-        <article class="flav" data-flav>
-          <figure><img src="assets/img/shisha-mastil.webp" alt="Cachimba de M7 Lounge" loading="lazy" width="928" height="1152"></figure>
-          <div class="flav__h"><h3 class="flav__t">Tabaco Negro</h3><span class="flav__p">20€</span></div>
-          <p class="flav__d">Más cuerpo y más intensidad, para quien ya sabe lo que busca.</p>
-          <ul class="chips"><li class="chip">Pikman<small>Fresa y frambuesa</small></li><li class="chip">Kyoto<small>Melocotón y lima</small></li><li class="chip">Zucca<small>Coca cola</small></li><li class="chip">Darknana<small>Fresa y frambuesa</small></li><li class="chip">Huracán<small>Frutos silvestres</small></li><li class="chip">R-Gams<small>Lima y limón</small></li></ul><p class="grp__note">Más de 20 sabores — pregunta al camarero.</p>
-        </article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= CARTA ================= -->
-<section class="menu" id="carta">
-  <div class="wrap">
-    <div class="sec-head sec-head--split">
-      <div>
-        <p class="eyebrow" data-reveal>La carta</p>
-        <h2 class="h-sec" data-lines><span class="line-mask"><span>Todo lo que <em>servimos</em></span></span></h2>
-      </div>
-      <p class="lead" data-reveal style="--d:.15s">Precios con IVA incluido. La misma carta en Salou y en Tarragona.</p>
-    </div>
-    <div class="menu__bar">
-      <div class="tabs" role="tablist" aria-label="Secciones de la carta" data-tabs></div>
-      <label class="search"><span class="sr">Buscar en la carta</span><svg><use href="#i-search"/></svg><input type="search" placeholder="Buscar: mojito, gin, menta…" autocomplete="off" data-menu-search></label>
-    </div>
-    <div class="menu__body" data-menu-body aria-live="polite">
-      <p class="menu__empty">Cargando la carta… Si no aparece, <a class="link" href="https://wa.me/34682078809" target="_blank" rel="noopener">pídenosla por WhatsApp</a>.</p>
-    </div>
-    <p class="menu__legal">Si tienes alguna alergia o intolerancia, avisa a nuestro equipo antes de pedir. Los precios pueden variar: la carta vigente es la del local.</p>
-  </div>
-</section>
-
-<!-- ================= FÚTBOL ================= -->
-<section class="futbol" id="futbol">
-  <div class="futbol__bg"><img src="assets/img/tgn-cueva.webp" alt="" loading="lazy" data-parallax=".14" width="1012" height="1800"></div>
-  <div class="wrap futbol__in">
-    <p class="eyebrow" data-reveal>Fútbol en directo</p>
-    <h2 class="h-sec" data-lines><span class="line-mask"><span>El partido se ve</span></span><span class="line-mask" style="--i:1"><span><em>mejor aquí</em></span></span></h2>
-    <p class="lead" data-reveal>Los grandes partidos en pantalla, con tu shisha, tu copa y tu gente. Las mesas buenas vuelan: reserva la tuya por WhatsApp.</p>
-    <div class="futbol__cta" data-reveal>
-      <a class="btn btn--gold" href="https://wa.me/34656997896?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20M7%20Tarragona%20para%20ver%20el%20partido" target="_blank" rel="noopener" data-magnetic><svg><use href="#i-wa"/></svg>Mesa en Tarragona</a>
-      <a class="btn btn--ghost" href="https://wa.me/34682078809?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20M7%20Salou%20para%20ver%20el%20partido" target="_blank" rel="noopener">Mesa en Salou</a>
-    </div>
-    <div class="futbol__tags" data-reveal><span>LaLiga</span><span>Champions</span><span>Clásicos</span><span>Derbis</span></div>
-  </div>
-</section>
-
-<!-- ================= GALERÍA ================= -->
-<section class="gallery" id="galeria">
-  <div class="wrap">
-    <div class="sec-head sec-head--split">
-      <div>
-        <p class="eyebrow" data-reveal>Ambiente</p>
-        <h2 class="h-sec" data-lines><span class="line-mask"><span>Así se ve <em>una noche</em></span></span></h2>
-      </div>
-      <p class="lead" data-reveal style="--d:.15s">Piedra, ámbar y neón. Toca cualquier foto para verla en grande.</p>
-    </div>
-    <div class="gal" data-gal>
-      <button class="gal__i" type="button" data-lb-src="assets/img/tgn-sala.webp" data-lb-cap="Tarragona · La sala"><img src="assets/img/tgn-sala.webp" alt="Tarragona · La sala — M7 Lounge" loading="lazy" width="1012" height="1800"><span>Tarragona · La sala</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/amb-vertido.webp" data-lb-cap="La barra en marcha"><img src="assets/img/amb-vertido.webp" alt="La barra en marcha — M7 Lounge" loading="lazy" width="928" height="1152"><span>La barra en marcha</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/real-0.webp" data-lb-cap="Noche de luna"><img src="assets/img/real-0.webp" alt="Noche de luna — M7 Lounge" loading="lazy" width="619" height="1100"><span>Noche de luna</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/sal-pared-verde.webp" data-lb-cap="Salou · La terraza"><img src="assets/img/sal-pared-verde.webp" alt="Salou · La terraza — M7 Lounge" loading="lazy" width="1012" height="1800"><span>Salou · La terraza</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/shisha-corona-detalle.webp" data-lb-cap="La de corona"><img src="assets/img/shisha-corona-detalle.webp" alt="La de corona — M7 Lounge" loading="lazy" width="928" height="1152"><span>La de corona</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/tgn-barra.webp" data-lb-cap="Tarragona · La barra"><img src="assets/img/tgn-barra.webp" alt="Tarragona · La barra — M7 Lounge" loading="lazy" width="1012" height="1800"><span>Tarragona · La barra</span></button>
-      <div class="gal__i gal__i--video"><video data-autoplay muted loop playsinline preload="none" poster="assets/img/video-poster.webp" data-src="assets/video/ambiente.mp4" aria-label="Vídeo del ambiente en M7 Lounge"></video></div>
-      <button class="gal__i" type="button" data-lb-src="assets/img/amb-brindis.webp" data-lb-cap="Brindis"><img src="assets/img/amb-brindis.webp" alt="Brindis — M7 Lounge" loading="lazy" width="928" height="1152"><span>Brindis</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/sal-barra.webp" data-lb-cap="Salou · La barra"><img src="assets/img/sal-barra.webp" alt="Salou · La barra — M7 Lounge" loading="lazy" width="1012" height="1800"><span>Salou · La barra</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/real-2.webp" data-lb-cap="Oh Baby"><img src="assets/img/real-2.webp" alt="Oh Baby — M7 Lounge" loading="lazy" width="828" height="1100"><span>Oh Baby</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/tgn-vinilos.webp" data-lb-cap="Pared de vinilos"><img src="assets/img/tgn-vinilos.webp" alt="Pared de vinilos — M7 Lounge" loading="lazy" width="1012" height="1800"><span>Pared de vinilos</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/amb-mojito.webp" data-lb-cap="Mojito clásico"><img src="assets/img/amb-mojito.webp" alt="Mojito clásico — M7 Lounge" loading="lazy" width="928" height="1152"><span>Mojito clásico</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/sal-lampara.webp" data-lb-cap="Salou · Detalle"><img src="assets/img/sal-lampara.webp" alt="Salou · Detalle — M7 Lounge" loading="lazy" width="1012" height="1800"><span>Salou · Detalle</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/real-3.webp" data-lb-cap="Sin prisa"><img src="assets/img/real-3.webp" alt="Sin prisa — M7 Lounge" loading="lazy" width="819" height="1100"><span>Sin prisa</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/tgn-luna.webp" data-lb-cap="Tarragona · La luna"><img src="assets/img/tgn-luna.webp" alt="Tarragona · La luna — M7 Lounge" loading="lazy" width="1012" height="1800"><span>Tarragona · La luna</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/sal-mojitos.webp" data-lb-cap="Recién hechos"><img src="assets/img/sal-mojitos.webp" alt="Recién hechos — M7 Lounge" loading="lazy" width="1012" height="1800"><span>Recién hechos</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/amb-goodtime.webp" data-lb-cap="Good Time"><img src="assets/img/amb-goodtime.webp" alt="Good Time — M7 Lounge" loading="lazy" width="928" height="1152"><span>Good Time</span></button>
-      <button class="gal__i" type="button" data-lb-src="assets/img/sal-neon.webp" data-lb-cap="Salou · Neón"><img src="assets/img/sal-neon.webp" alt="Salou · Neón — M7 Lounge" loading="lazy" width="928" height="1152"><span>Salou · Neón</span></button>
-    </div>
-    <div class="gal__more" data-reveal>
-      <a class="link" href="https://www.instagram.com/m7_lounge/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@m7_lounge</a>
-      <a class="link" href="https://www.instagram.com/m7_tarragona/" target="_blank" rel="noopener"><svg><use href="#i-ig"/></svg>@m7_tarragona</a>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FAQ ================= -->
-<section class="faq" id="faq">
-  <div class="wrap faq__grid">
-    <div>
-      <p class="eyebrow" data-reveal>Antes de venir</p>
-      <h2 class="h-sec" data-lines><span class="line-mask"><span>Preguntas</span></span><span class="line-mask" style="--i:1"><span><em>rápidas</em></span></span></h2>
-    </div>
-    <div data-reveal>
-      <details class="qa" name="faq" open><summary>¿Cómo reservo mesa?<i></i></summary><p>Por WhatsApp, directamente con el local: <a href="https://wa.me/34682078809?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20M7%20Salou" target="_blank" rel="noopener">Salou (682 078 809)</a> o <a href="https://wa.me/34656997896?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20M7%20Tarragona" target="_blank" rel="noopener">Tarragona (656 99 78 96)</a>. Dinos día, hora y cuántos sois y te confirmamos.</p></details>
-      <details class="qa" name="faq"><summary>¿Qué horario tenéis?<i></i></summary><p>Abrimos todos los días a las 17:00. De domingo a jueves cerramos a las 02:30; viernes, sábados y festivos, a las 03:00. El mismo horario en los dos locales.</p></details>
-      <details class="qa" name="faq"><summary>¿Cuánto cuesta una shisha?<i></i></summary><p>Las shishas de la carta cuestan 15 € y las de tabaco negro, 20 €. Tienes todos los sabores en la <a href="#shishas">carta de shishas</a>.</p></details>
-      <details class="qa" name="faq"><summary>¿Ponéis los partidos?<i></i></summary><p>Sí, los grandes partidos se ven en pantalla. Para asegurarte mesa, resérvala antes por WhatsApp.</p></details>
-      <details class="qa" name="faq"><summary>¿Hay opciones sin alcohol?<i></i></summary><p>Sí. Algunos cócteles, como el Cosmopolitan, se pueden pedir sin alcohol, y además tienes batidos, infusiones, cafés y refrescos. Pregunta a nuestro equipo.</p></details>
-      <details class="qa" name="faq"><summary>¿La terraza está abierta todo el año?<i></i></summary><p>La terraza de Salou es semicerrada y tiene estufas, así que se está a gusto también cuando refresca.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ================= RESERVAR ================= -->
-<section class="cta" id="reservar">
-  <div class="marquee marquee--big" aria-hidden="true">
-    <div class="marquee__t"><span>Reserva tu mesa</span><span>esta noche</span><span>Reserva tu mesa</span><span>esta noche</span></div>
-    <div class="marquee__t"><span>Reserva tu mesa</span><span>esta noche</span><span>Reserva tu mesa</span><span>esta noche</span></div>
-  </div>
-  <div class="wrap cta__in">
-    <h2 class="sr">Reserva tu mesa</h2>
-    <p class="lead" style="margin-inline:auto" data-reveal>Elige local y escríbenos. Te contestamos por WhatsApp y te guardamos el mejor sitio.</p>
-    <div class="cta__cards">
-      <a class="rcard" href="https://wa.me/34682078809?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20M7%20Salou" target="_blank" rel="noopener" data-glow data-reveal>
-        <small>N.º 01</small><b>Salou</b><span>Carrer Major, 7 · 682 078 809</span><em><svg><use href="#i-wa"/></svg>Reservar por WhatsApp</em>
-      </a>
-      <a class="rcard" href="https://wa.me/34656997896?text=Hola%2C%20quiero%20reservar%20una%20mesa%20en%20M7%20Tarragona" target="_blank" rel="noopener" data-glow data-reveal style="--d:.12s">
-        <small>N.º 02</small><b>Tarragona</b><span>Carrer de la Nau, 12 · 656 99 78 96</span><em><svg><use href="#i-wa"/></svg>Reservar por WhatsApp</em>
-      </a>
-    </div>
-  </div>
-</section>
-
 </main>
-
 <footer class="foot">
   <div class="wrap">
     <div class="foot__grid">
-      <div class="foot__brand"><span class="neon">M7</span><p>Shisha &amp; cocktail lounge en Salou y Tarragona. Abierto cada día desde las 17:00.</p></div>
+      <div class="foot__brand"><span class="neon">M7</span><img class="brand__l" src="assets/img/logo-lounge-1.webp" alt="Lounge" width="345" height="166"><p>Shisha &amp; cocktail lounge en Salou y Tarragona. Abierto cada día desde las 17:00.</p></div>
       <div><h3>Salou</h3><ul><li>Carrer Major, 7</li><li>43840 Salou</li><li><a href="tel:+34682078809">+34 682 078 809</a></li><li><a href="https://www.instagram.com/m7_lounge/" target="_blank" rel="noopener">@m7_lounge</a></li></ul></div>
       <div><h3>Tarragona</h3><ul><li>Carrer de la Nau, 12</li><li>43003 Tarragona</li><li><a href="tel:+34656997896">+34 656 99 78 96</a></li><li><a href="https://www.instagram.com/m7_tarragona/" target="_blank" rel="noopener">@m7_tarragona</a></li></ul></div>
-      <div><h3>Horario</h3><ul><li>Dom a jue · 17:00 – 02:30</li><li>Vie, sáb y festivos · 17:00 – 03:00</li><li><a href="#carta">Ver la carta</a></li><li><button type="button" data-reserve>Reservar mesa</button></li></ul></div>
+      <div><h3>Horario</h3><ul><li>Dom a jue · 17:00 – 02:30</li><li>Vie, sáb y festivos · 17:00 – 03:00</li><li><a href="carta.html">Ver la carta</a></li><li><button type="button" data-reserve>Reservar mesa</button></li></ul></div>
     </div>
     <div class="foot__base">
       <span>© <span data-year>2026</span> M7 Lounge · Salou &amp; Tarragona. Alcohol y shisha solo para mayores de 18 años. Bebe con moderación.</span>
@@ -476,15 +251,11 @@
     </div>
   </div>
 </footer>
-
 <nav class="mbar" data-mbar aria-label="Accesos rápidos">
-  <a href="#carta"><svg><use href="#i-book"/></svg>Carta</a>
-  <a href="#locales"><svg><use href="#i-pin"/></svg>Locales</a>
+  <a href="carta.html"><svg><use href="#i-book"/></svg>Carta</a>
+  <a href="locales.html"><svg><use href="#i-pin"/></svg>Locales</a>
   <button type="button" class="is-main" data-reserve><svg><use href="#i-wa"/></svg>Reservar</button>
 </nav>
-<a class="totop" href="#top" data-totop aria-label="Volver arriba"><svg><use href="#i-up"/></svg></a>
-
-<!-- Diálogo: elegir local -->
 <dialog data-dlg="reserve" aria-labelledby="dlg-reserve-t">
   <div class="dlg">
     <button class="dlg__x" type="button" data-dlg-close aria-label="Cerrar"><svg><use href="#i-x"/></svg></button>
@@ -497,15 +268,6 @@
     </div>
   </div>
 </dialog>
-
-<!-- Lightbox -->
-<div class="lb" data-lb role="dialog" aria-modal="true" aria-label="Foto ampliada" aria-hidden="true">
-  <img alt="" data-lb-img>
-  <button class="lb__x" type="button" data-lb-close aria-label="Cerrar"><svg><use href="#i-x"/></svg></button>
-  <button class="lb__p" type="button" data-lb-prev aria-label="Foto anterior"><svg><use href="#i-l"/></svg></button>
-  <button class="lb__n" type="button" data-lb-next aria-label="Foto siguiente"><svg><use href="#i-r"/></svg></button>
-  <p class="lb__c" data-lb-cap></p>
-</div>
 
 <!-- Cookies -->
 <div class="ck" data-ck role="dialog" aria-live="polite" aria-labelledby="ck-t" aria-describedby="ck-d">
@@ -532,8 +294,9 @@
     </div>
   </div>
 </dialog>
-
-<script defer src="menu.js?v=20261110"></script>
-<script defer src="main.js?v=20261110"></script>
+<script defer src="menu.js?v=202612152338"></script>
+<script defer src="main.js?v=202612152338"></script>
+<script defer src="local.js?v=202612152338"></script>
+<script defer src="navidad.js?v=202612152338"></script>
 </body>
 </html>
