@@ -574,3 +574,14 @@ dialog::backdrop{background:rgba(6,5,4,.8);backdrop-filter:blur(8px);-webkit-bac
   html{scroll-behavior:auto}
 }
 @media print{.nav,.mbar,.ck,.grain,.cursor,.splash,.progress,.totop{display:none!important}body{background:#fff;color:#000}}
+
+/* Web más corta (15-12-2026): galería en 2 columnas en móvil, carta plegada con «Ver toda la carta», un solo cartel por local */
+@media (max-width:700px){
+  .gal{columns:2;column-gap:8px}.gal__i{margin-bottom:8px}
+  .venue__media figure+figure{display:none}
+  .menu__body{columns:auto}
+  .menu__body.is-folded{max-height:620px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);mask-image:linear-gradient(180deg,#000 75%,transparent)}
+}
+.menu__more{display:flex;margin:18px auto 0}
+.menu__more[hidden]{display:none}
+@media (max-width:700px){.venue__media{aspect-ratio:4/3}.venue__media figure:nth-child(1),.venue--flip .venue__media figure:nth-child(1){inset:0}}

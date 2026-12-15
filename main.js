@@ -333,6 +333,7 @@
         MENU[active].forEach(function (g) { html += group(g, i++, "", ""); });
       }
       body.innerHTML = html;
+      fold(q.length < 2);
       $$(".tab", tabsEl).forEach(function (t) { t.setAttribute("aria-selected", (q.length < 2 && t.getAttribute("data-k") === active) ? "true" : "false"); });
     }
     tabsEl.innerHTML = keys.map(function (k) { return '<button class="tab" type="button" role="tab" data-k="' + esc(k) + '">' + esc(k) + "</button>"; }).join("");
@@ -347,6 +348,14 @@
       }
       t.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
     });
+    /* Carta plegada en móvil: se ve el principio y «Ver toda la carta» la abre */
+    var more = $("[data-menu-more]"), abierta = false;
+    function fold(on) {
+      var plegar = on && !abierta && win.matchMedia("(max-width:700px)").matches;
+      body.classList.toggle("is-folded", plegar);
+      if (more) more.hidden = !(plegar && body.scrollHeight > 640);
+    }
+    if (more) more.addEventListener("click", function () { abierta = true; fold(false); });
     if (input) input.addEventListener("input", render);
     render();
     /* enlaces profundos: #carta-shishas, etc. */

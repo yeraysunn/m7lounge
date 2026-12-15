@@ -59,12 +59,9 @@ for i, g in enumerate(menu["Shishas"]):
 
 # ---------- Galería ----------
 GAL = [
-    ("tgn-sala", "Tarragona · La sala"), ("amb-vertido", "La barra en marcha"), ("real-0", "Noche de luna"),
-    ("sal-pared-verde", "Salou · La terraza"), ("shisha-corona-detalle", "La de corona"), ("tgn-barra", "Tarragona · La barra"),
-    ("VIDEO", ""), ("amb-brindis", "Brindis"), ("sal-barra", "Salou · La barra"), ("real-2", "Oh Baby"),
-    ("tgn-vinilos", "Pared de vinilos"), ("amb-mojito", "Mojito clásico"), ("sal-lampara", "Salou · Detalle"),
-    ("real-3", "Sin prisa"), ("tgn-luna", "Tarragona · La luna"), ("sal-mojitos", "Recién hechos"),
-    ("amb-goodtime", "Good Time"), ("sal-neon", "Salou · Neón"),
+    ("tgn-sala", "Tarragona · La sala"), ("amb-vertido", "La barra en marcha"), ("sal-pared-verde", "Salou · La terraza"),
+    ("shisha-corona-detalle", "La de corona"), ("VIDEO", ""), ("amb-brindis", "Brindis"),
+    ("sal-barra", "Salou · La barra"), ("tgn-luna", "Tarragona · La luna"), ("sal-neon", "Salou · Neón"),
 ]
 gal = []
 for f, cap in GAL:
