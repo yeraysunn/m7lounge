@@ -367,3 +367,6 @@ main > .room + section .sec-head .eyebrow,main > .room + .rail .eyebrow{display:
 @media(max-width:1079px){.tel{position:static}.nav__cta{position:relative}}
 @media(max-width:520px){.tel summary{width:44px;height:44px}.nav__cta{gap:9px}}
 @media(max-width:374px){.tel summary{width:40px;height:40px}.nav__cta{gap:7px}.nav .btn--sm{padding:0 13px}}
+
+/* M7 Club oculto: el aviso del sorteo va solo y ocupa todo el ancho en móvil */
+@media(max-width:820px){.avisos .aviso:only-child{grid-column:1/-1}}
