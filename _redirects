@@ -1,0 +1,3 @@
+# M7 Club retirado de momento: su página lleva al sorteo. Para recuperarlo, borra estas líneas y deshaz el commit.
+/puntos.html /#sorteo 302
+/puntos /#sorteo 302
