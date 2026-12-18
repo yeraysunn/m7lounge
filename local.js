@@ -145,3 +145,10 @@
   function re() { if (act) ve(act); }
   re(); addEventListener("resize", re); if (document.fonts && document.fonts.ready) document.fonts.ready.then(re);
 })();
+
+/* Teléfono de la cabecera: se cierra al tocar fuera o con Escape */
+(function () {
+  var t = document.querySelector("[data-tel]"); if (!t) return;
+  document.addEventListener("click", function (e) { if (t.open && !t.contains(e.target)) t.open = false; });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") t.open = false; });
+})();

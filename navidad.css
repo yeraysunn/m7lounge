@@ -175,3 +175,13 @@
   .cartel::before,.cartel::after{display:none}
   .cartel__f{z-index:2;bottom:calc(100% - 5vw);width:108%}
 }
+
+/* ---------- Móvil (18/12, Yeray): escena más alta para que las fotos de los arcos se vean enteras ----------
+   --x = lo que se alarga. La escena se queda fija por abajo (top negativo): el título sube y los arcos se quedan. */
+@media(max-width:820px){
+  .navi{--x:calc(24px + 48vw)}
+  .navi.is-live .cartel{top:calc(var(--nav-h) + 16px + 25.5vw*1.08 + 6px + 13vw + 34px)}
+  .navi.is-live{height:calc(270svh + var(--x))}
+  .navi.is-live .navi__esc{height:calc(100svh + var(--d) + var(--x));top:calc(-1 * var(--x))}
+  .navi__arcos{min-height:calc(230px + var(--x))}
+}

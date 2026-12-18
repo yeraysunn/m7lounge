@@ -1,0 +1,10 @@
+# Cloudflare Pages (proyecto «m7lounge»). Solo hace falta para el contador de visitas y clics:
+# conecta la base de datos D1 «m7lounge» a functions/api/visita.js con el nombre DB.
+name = "m7lounge"
+pages_build_output_dir = "."
+compatibility_date = "2026-10-17"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "m7lounge"
+database_id = "8ecf0fe3-5ae1-4043-8344-1568eab5599e"

@@ -24,12 +24,12 @@
   }
 
   /* Escena */
-  var senal, cartel, poste, garco, golpe = 0, esc, globo, arcos, fotos, letras, arcs, now = -1;
+  var tit, senal, cartel, poste, garco, golpe = 0, esc, globo, arcos, fotos, letras, arcs, now = -1;
   if (nv) {
     nv.classList.add("is-live");
     esc = nv.querySelector(".navi__esc"); globo = nv.querySelector(".navi__globo"); arcos = nv.querySelector(".navi__arcos");
     arcs = [].slice.call(nv.querySelectorAll(".arco")); fotos = arcs.map(function (a) { return a.querySelector("img"); });
-    letras = [].slice.call(nv.querySelectorAll("h2 b")); senal = nv.querySelector(".senal"); garco = nv.querySelector(".gui--arco"); cartel = nv.querySelector(".cartel"); poste = nv.querySelector(".poste");
+    letras = [].slice.call(nv.querySelectorAll("h2 b")); tit = nv.querySelector("h2"); senal = nv.querySelector(".senal"); garco = nv.querySelector(".gui--arco"); cartel = nv.querySelector(".cartel"); poste = nv.querySelector(".poste");
   }
   if (nv) senal.addEventListener("pointerenter", function () { golpe = 1; });
   var enEscena = false;
@@ -45,6 +45,9 @@
       a.style.clipPath = "inset(" + (100 * (1 - q)).toFixed(1) + "% 0 0 0 round 999px 999px 0 0)";
       fotos[i].style.transform = "translate3d(0," + (7 - 14 * now).toFixed(2) + "%,0) scale(" + (1.16 - 0.14 * q).toFixed(3) + ")";
     });
+    /* Móvil: la escena es más alta que la pantalla; el título se desvanece al pasar bajo la barra */
+    var et = esc.getBoundingClientRect().top;
+    tit.style.opacity = movil ? clamp(1 + et / (W * 0.4), 0, 1).toFixed(3) : "";
     arcos.style.transform = movil ? "translate3d(" + (-(arcos.scrollWidth - W + 2 * 20) * seg(now, 0.42, 0.9)).toFixed(1) + "px,0,0)" : "none";
     /* La señal brota del suelo, se pasa un poco y se queda; tiembla cuando pasa Papá Noel o la tocas */
     var sp = seg(now, 0.3, 0.46), re = sp === 0 ? 0 : sp === 1 ? 1 : 1 - Math.pow(2, -9 * sp) * Math.cos(sp * 12);
