@@ -67,7 +67,7 @@ window.M7_MENU = {
       { n: 'Old School', d: 'Uva y menta' }, { n: 'Rasberry Mint', d: 'Frambuesa y menta' },
       { n: 'Sexy Green', d: 'Menta dulce' }, { n: 'Limón Mint', d: 'Limón y menta dulce' },
       { n: 'Doble Apple Mint', d: 'Doble manzana, anís y menta' } ] },
-    { title: 'Tabaco Negro', price: '20€', note: 'Más de 20 sabores — pregunta al camarero.', items: [
+    { title: 'Tabaco Negro', price: '18€', note: 'Más de 20 sabores — pregunta al camarero.', items: [
       { n: 'Pikman', d: 'Fresa y frambuesa' }, { n: 'Kyoto', d: 'Melocotón y lima' },
       { n: 'Zucca', d: 'Coca cola' }, { n: 'Darknana', d: 'Fresa y frambuesa' },
       { n: 'Huracán', d: 'Frutos silvestres' }, { n: 'R-Gams', d: 'Lima y limón' } ] }
